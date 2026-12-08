@@ -293,7 +293,8 @@ def main():
         append(str(solve_case(ws, vs, W)))
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, name[:-3] + ".out"), "wb") as f:
+    out_name = os.path.basename(name)[:-3] + ".out"
+    with open(os.path.join(out_dir, out_name), "wb") as f:
         f.write(("\n".join(out) + "\n").encode())
 
 
